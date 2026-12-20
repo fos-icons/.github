@@ -10,11 +10,13 @@
 <h3 align="center">Fos Icons</h3>
 
 <p align="center">
-  1,500+ open-source icons in Regular, Solid, Duocolor, and Duotone, drawn on one 24px grid.<br>
+  <!-- fact:icons -->2,018<!-- /fact --> icons for product UI, drawn on one 24px grid.<br>
+  Regular and Filled are free under MIT at five optical sizes; Duocolor, Duotone and Shaded are paid styles.<br>
   <a href="https://www.fosicons.com">Website</a> ·
+  <a href="https://www.fosicons.com/docs">Docs</a> ·
   <a href="https://github.com/fos-icons/fos-icons">Library</a> ·
-  <a href="https://github.com/fos-icons/fos-icons/tree/main/packages">Packages</a> ·
-  <a href="https://www.fosicons.com/ai-agents">AI agents</a>
+  <a href="https://github.com/fos-icons/fos-icons/releases">Releases</a> ·
+  <a href="https://www.fosicons.com/docs/ai-agents">AI agents</a>
 </p>
 
 <p align="center">
@@ -26,22 +28,39 @@
   </a>
 </p>
 
+## Styles
+
+| Style | What it is | License |
+| --- | --- | --- |
+| Regular | A 1.25px line at 24px, with round caps and joins | MIT |
+| Filled | Its own solid interpretation, with details kept open | MIT |
+| Duocolor | Regular with a second color on the meaningful detail | Pro |
+| Duotone | A tinted body under dark details | Pro |
+| Shaded | A sketched line with diagonal hatching | Advanced |
+| Animated | CSS-only motion for <!-- fact:animated -->1,782<!-- /fact --> Regular icons | MIT |
+
+Compare them on the [Styles](https://www.fosicons.com/docs/styles) page.
+
 ## Packages
+
+Version <!-- fact:version -->0.10.0<!-- /fact --> on npm, with Regular and Filled. See the
+[releases](https://github.com/fos-icons/fos-icons/releases) for what changed.
 
 | Framework | Package | Source |
 | --- | --- | --- |
 | React | `@fos-icons/react` | [packages/react](https://github.com/fos-icons/fos-icons/tree/main/packages/react) |
+| React Native / Expo | `@fos-icons/react-native` | [packages/react-native](https://github.com/fos-icons/fos-icons/tree/main/packages/react-native) |
 | Vue | `@fos-icons/vue` | [packages/vue](https://github.com/fos-icons/fos-icons/tree/main/packages/vue) |
 | Svelte | `@fos-icons/svelte` | [packages/svelte](https://github.com/fos-icons/fos-icons/tree/main/packages/svelte) |
 | SolidJS | `@fos-icons/solid` | [packages/solid](https://github.com/fos-icons/fos-icons/tree/main/packages/solid) |
 | Angular | `@fos-icons/angular` | [packages/angular](https://github.com/fos-icons/fos-icons/tree/main/packages/angular) |
-| Flutter | `fos_icons` | [packages/flutter](https://github.com/fos-icons/fos-icons/tree/main/packages/flutter) |
+| Flutter | `fos_icons` (unpublished) | [packages/flutter](https://github.com/fos-icons/fos-icons/tree/main/packages/flutter) |
 
 ## AI agents
 
 A free MCP server at `https://www.fosicons.com/mcp` lets coding agents search the
 library and write exact imports. Setup for every client is at
-[fosicons.com/ai-agents](https://www.fosicons.com/ai-agents).
+[fosicons.com/docs/ai-agents](https://www.fosicons.com/docs/ai-agents).
 
 | Client | Install | Source |
 | --- | --- | --- |
@@ -58,6 +77,8 @@ library and write exact imports. Setup for every client is at
 
 ## Get involved
 
-[Request an icon](https://github.com/fos-icons/fos-icons/issues/new) or browse the
-[design principles](https://github.com/fos-icons/fos-icons/blob/main/ICON_STYLE_PRINCIPLES.md).
-Fos Icons is MIT licensed; brand marks belong to their owners.
+[Request an icon](https://github.com/fos-icons/fos-icons/issues/new) or read the
+[design guide](https://www.fosicons.com/docs/design-guide).
+Regular and Filled are MIT licensed; the paid styles follow the
+[Pro terms](https://github.com/fos-icons/fos-icons/blob/main/PRO-LICENSE.md),
+and brand marks belong to their owners.
