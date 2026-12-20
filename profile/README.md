@@ -23,7 +23,7 @@
   <a href="https://www.fosicons.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="preview-dark.svg">
-      <img src="preview-light.svg" width="896" alt="A sample of Fos Icons in Regular, Duocolor, and Duotone">
+      <img src="preview-light.svg" width="896" alt="Six Fos Icons (home Wi-Fi, lighthouse, crystal award, asterisk, battery and lock) in Regular, Filled, Duocolor, Duotone and Shaded">
     </picture>
   </a>
 </p>
