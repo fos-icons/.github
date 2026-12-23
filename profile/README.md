@@ -56,7 +56,7 @@ Version <!-- fact:version -->1.0.0<!-- /fact --> on npm, with Regular and Filled
 | Angular | `@fos-icons/angular` | [packages/angular](https://github.com/fos-icons/fos-icons/tree/main/packages/angular) |
 | Flutter | [`fos_icons`](https://pub.dev/packages/fos_icons) on pub.dev | [packages/flutter](https://github.com/fos-icons/fos-icons/tree/main/packages/flutter) |
 | SwiftUI | [`FosIcons`](https://www.fosicons.com/docs/swift) through Swift Package Manager | [packages/swift](https://github.com/fos-icons/fos-icons/tree/main/packages/swift) |
-| Kotlin Compose | [`com.fosicons:fos-icons-compose`](https://www.fosicons.com/docs/kotlin) as a local build | [packages/kotlin](https://github.com/fos-icons/fos-icons/tree/main/packages/kotlin) |
+| Kotlin Compose | [`com.fosicons:fos-icons-compose`](https://www.fosicons.com/docs/kotlin) on Maven Central | [packages/kotlin](https://github.com/fos-icons/fos-icons/tree/main/packages/kotlin) |
 
 ## AI agents
 
