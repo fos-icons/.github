@@ -43,7 +43,7 @@ Compare them on the [Styles](https://www.fosicons.com/docs/getting-started#style
 
 ## Packages
 
-Version <!-- fact:version -->1.0.0<!-- /fact --> on npm, with Regular and Filled. See the
+Version <!-- fact:version -->1.1.0<!-- /fact --> on npm, with Regular and Filled. See the
 [releases](https://github.com/fos-icons/fos-icons/releases) for what changed.
 
 | Framework | Package | Source |
