@@ -10,7 +10,7 @@
 <h3 align="center">Fos Icons</h3>
 
 <p align="center">
-  <!-- fact:icons -->2,876<!-- /fact --> icons for product UI, drawn on one 24px grid.<br>
+  <!-- fact:icons -->2,911<!-- /fact --> icons for product UI, drawn on one 24px grid.<br>
   Regular and Filled are free under MIT at five optical sizes; Duocolor, Duotone and Shaded are paid styles.<br>
   <a href="https://www.fosicons.com">Website</a> ·
   <a href="https://www.fosicons.com/docs">Docs</a> ·
@@ -37,7 +37,7 @@
 | Duocolor | Regular with a second color on the meaningful detail | Pro |
 | Duotone | A tinted body under dark details | Pro |
 | Shaded | A sketched line with diagonal hatching | Advanced |
-| Animated | CSS-only motion for <!-- fact:animated -->2,607<!-- /fact --> Regular icons | MIT |
+| Animated | CSS-only motion for <!-- fact:animated -->2,642<!-- /fact --> Regular icons | MIT |
 
 Compare them on the [Styles](https://www.fosicons.com/docs/getting-started#styles) page.
 
